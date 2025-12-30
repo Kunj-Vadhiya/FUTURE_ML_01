@@ -1,0 +1,9 @@
+Metric,Value
+Total Historical Sales,84830.00
+Average Daily Sales,90.53
+Projected 30-Day Sales,2690.16
+Projected 90-Day Sales,11696.03
+Model Accuracy (R²),0.0237
+Forecast Error (MAE),69.05
+Peak Sales Day,Sat
+Lowest Sales Day,Tue
